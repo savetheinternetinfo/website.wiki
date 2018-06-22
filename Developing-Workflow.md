@@ -4,10 +4,10 @@
 * Frontend and backend go to one branch - to speed up the workflow
 * Names are like following:
 
-* feature/<branchname>
-* personal/<your git name>
-* bug/<branchname>
-* misc/<name>
+* feature/"branchname"
+* personal/"your git name"
+* bug/"branchname"
+* misc/"name"
 
 and so on..
 # Workflow:
