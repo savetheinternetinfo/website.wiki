@@ -14,4 +14,4 @@ app.get("/", (req, res) => {
 });
 ```
 
-This will show a 500 page and if the hostname is `localhost:300` or `dev.savetheinternet.info` it will show the error message
+This will show a 500 page and if the hostname is `localhost:3000` or `dev.savetheinternet.info` it will show the error message
